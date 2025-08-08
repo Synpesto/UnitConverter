@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">My Application</string>
+<!--    Unit Converter-->
+    <string name="input_value">Input Value:</string>
+    <string name="input_unit">Input unit</string>
+    <string name="desired_unit">Answer:</string>
+    <string-array name="desired_unit">
+        <item>Millimeters</item>
+        <item>Meters</item>
+        <item>Mile</item>
+        <item>Foot</item>
+    </string-array>
+    <string-array name="output_unit">
+        <item>Millimeters</item>
+        <item>Meters</item>
+        <item>Mile</item>
+        <item>Foot</item>
+    </string-array>
+    <string name="output">Output Unit</string>
+    <string name="btnConvert">Convert</string>
+</resources>
